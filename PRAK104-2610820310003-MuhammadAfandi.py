@@ -1,4 +1,4 @@
-hargaA = 4000000
+hargaA = 400000
 hargaB = 350000
 
 akhirA = int(hargaA - (hargaA * 0.13))
